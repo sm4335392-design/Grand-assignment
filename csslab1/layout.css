@@ -1,0 +1,21 @@
+body{
+    background-color: red;
+}
+.form{
+    text-align: center;
+    
+    color: red;
+}
+fieldset
+{
+    background-color: white;
+    border-radius: 20px;
+    width: 100px;
+    align-items: center;
+    margin-left:  500px;
+    margin-top: 200px;
+}
+button{
+    color: red;
+    font-weight: bold;
+}

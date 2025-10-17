@@ -1,0 +1,12 @@
+
+
+.high{
+    background-color:white;
+    justify-content: space-between;
+    display: flex;
+}
+.girl{
+    gap: 30px;
+    display: flex;
+    justify-content: space-between;
+}

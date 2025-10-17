@@ -1,0 +1,65 @@
+body{ 
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.nav{
+background-color: red;
+border: 2px solid black;
+display: flex;
+justify-content: space-between;
+height: 100px;
+margin-bottom: 20px;
+
+
+}
+
+
+
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    
+}
+h1{
+    text-align: center;
+    padding-right: 950px;
+    
+    
+    
+
+
+}
+
+
+.sal{
+    justify-content: space-between;
+    display: flex;
+}
+
+
+
+
+a{
+    text-decoration: none;
+    color: white;
+    
+    
+}
+.gi{
+padding-left: 1000px; 
+
+
+}
+
+
+
+li{
+    list-style: none;
+    font-display: inline-block;
+}
+ul{
+
+}

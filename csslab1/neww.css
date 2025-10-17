@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d4ebeb;
+  margin: 0;
+  padding: 0;
+}
+
+#container {
+  width: 90%;
+  margin: 20px auto;
+  overflow: hidden; /* keeps floats inside */
+}
+
+#friends {
+  float: left;
+  width: 20%;
+  background-color: #b3e6e6;
+  padding: 10px;
+  border: 2px solid #66cccc;
+  box-sizing: border-box;
+}
+
+#friends h1 {
+  font-size: 20px;
+  margin-top: 0;
+  color: #004d4d;
+  text-align: center;
+}
+
+#friends ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+#friends a {
+  text-decoration: none;
+  color: #004d4d;
+}
+
+#journal {
+  float: left;
+  width: 75%;
+  margin-left: 5%;
+  background-color: #e6ffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+#journal h1 {
+  color: #008080;
+  font-size: 28px;
+  margin-bottom: 0;
+}
+
+#journal h2 {
+  color: #66b2b2;
+  font-style: italic;
+  margin-top: 0;
+}
+
+.entry {
+  background-color: #ccffff;
+  /* margin: 15px 0; */
+  /* padding: 10px; */
+  border: 1px solid #99cccc;
+  border-radius: 5px;
+
+  
+    margin: 0;
+    padding: 2px;
+    /* color: teal; */
+     overflow: auto;
+     float: left;
+    
+     margin-left: 20%;
+     margin-right: 20%;
+    
+    
+}
+
+
+
+
+
+
+
+
+
+.entry h3 {
+  color: #008080;
+  margin-top: 0;
+}
+img {
+    display: block;
+    margin: 10px 0;
+    width: 120px;
+    height: 120px;
+    float: inline-end;
+   
+}
+
+.entry p {
+  color: #003333;
+}
+
+@media screen and (max-width: 768px) {
+  /* Mobile layout */
+  #friends, #journal {
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
